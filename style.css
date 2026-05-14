@@ -1,0 +1,233 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0a0f1c;
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAV */
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 40px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.logo{
+color:#00ffff;
+}
+
+/* HOME */
+.home{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.profile{
+width:140px;
+height:140px;
+border-radius:50%;
+background:#222;
+border:3px solid #00ffff;
+box-shadow:0 0 25px #00ffff;
+margin:auto;
+}
+
+h1 span{
+color:#00ffff;
+}
+
+.typing{
+margin-top:10px;
+color:#aaa;
+}
+
+/* BUTTONS */
+.btn-group{
+margin-top:15px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+margin:5px;
+background:#00ffff;
+color:black;
+border-radius:8px;
+text-decoration:none;
+}
+
+.outline{
+background:transparent;
+border:1px solid #00ffff;
+color:#00ffff;
+}
+
+/* SOCIAL */
+.social-icons{
+margin-top:10px;
+font-size:28px;
+}
+
+.social-icons i{
+margin:10px;
+color:white;
+transition:0.3s;
+}
+
+.social-icons i:hover{
+color:#00ffff;
+}
+
+/* SECTIONS */
+.section{
+padding:100px 40px;
+text-align:center;
+}
+
+/* ABOUT BOX */
+.about-box{
+max-width:800px;
+margin:auto;
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+line-height:1.7;
+}
+
+/* SKILLS */
+.skills-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.skill-category{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+
+.skill-category:hover{
+transform:translateY(-5px);
+border:1px solid #00ffff;
+}
+
+.skill{
+margin:12px 0;
+text-align:left;
+}
+
+.skill span{
+font-size:14px;
+color:#ddd;
+}
+
+.bar{
+height:6px;
+background:#222;
+border-radius:10px;
+overflow:hidden;
+}
+
+.bar div{
+height:100%;
+background:linear-gradient(90deg,#00ffff,#0077ff);
+}
+
+/* GRID */
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px;
+}
+
+/* CARDS */
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:12px;
+cursor:pointer;
+transition:0.3s;
+min-width:180px;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:scale(1.08);
+background:#00ffff;
+color:black;
+}
+
+/* MODAL */
+#modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+}
+
+.modal-box{
+background:#111;
+padding:30px;
+width:400px;
+border-radius:10px;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:22px;
+}
+
+/* SCROLL ANIMATION */
+.scroll{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.scroll.show{
+opacity:1;
+transform:translateY(0);
+}

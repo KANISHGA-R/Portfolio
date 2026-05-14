@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kanishga Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<header>
+  <nav>
+    <h2 class="logo">Kanishga</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section home scroll">
+
+  <div class="home-content">
+
+    <div class="profile"></div>
+
+    <h1>Hi, I'm <span>Kanishga R</span></h1>
+
+    <h3>Electronics & Communication Engineering Student</h3>
+
+    <p class="typing"></p>
+
+    <div class="social-icons">
+      <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
+    </div>
+
+    <div class="btn-group">
+      <a href="resume.pdf" target="_blank" class="btn">View Resume</a>
+      <a href="resume.pdf" download class="btn outline">Download Resume</a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section scroll">
+  <h2>About Me</h2>
+
+  <div class="about-box">
+    <p>
+      I am an Electronics and Communication Engineering student passionate about Embedded Systems, AI, IoT, and Software Development.
+    </p>
+
+    <p>
+      I enjoy building real-world projects that combine hardware and software such as smart automation systems and computer vision applications.
+    </p>
+
+    <p>
+      My goal is to become an Embedded Software Engineer contributing to intelligent and efficient systems.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section scroll">
+  <h2>Skills</h2>
+
+  <div class="skills-container">
+
+    <div class="skill-category">
+      <h3>Programming</h3>
+      <div class="skill"><span>Python</span><div class="bar"><div style="width:85%"></div></div></div>
+      <div class="skill"><span>C</span><div class="bar"><div style="width:80%"></div></div></div>
+      <div class="skill"><span>MySQL</span><div class="bar"><div style="width:75%"></div></div></div>
+    </div>
+
+    <div class="skill-category">
+      <h3>Web</h3>
+      <div class="skill"><span>HTML</span><div class="bar"><div style="width:90%"></div></div></div>
+      <div class="skill"><span>CSS</span><div class="bar"><div style="width:85%"></div></div></div>
+    </div>
+
+    <div class="skill-category">
+      <h3>AI / Vision</h3>
+      <div class="skill"><span>OpenCV</span><div class="bar"><div style="width:80%"></div></div></div>
+      <div class="skill"><span>Face Recognition</span><div class="bar"><div style="width:75%"></div></div></div>
+    </div>
+
+    <div class="skill-category">
+      <h3>Embedded</h3>
+      <div class="skill"><span>STM32</span><div class="bar"><div style="width:80%"></div></div></div>
+      <div class="skill"><span>Embedded C</span><div class="bar"><div style="width:85%"></div></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section scroll">
+  <h2>Projects</h2>
+
+  <div class="grid">
+    <div class="card" onclick="openProject(0)">Smart Attendance System</div>
+    <div class="card" onclick="openProject(1)">Baby Cradle System</div>
+    <div class="card" onclick="openProject(2)">Ladle Tracking System</div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section scroll">
+  <h2>Certifications</h2>
+
+  <div class="grid">
+    <div class="card" onclick="openCert(0)">STM32 AI Certification</div>
+    <div class="card" onclick="openCert(1)">Java Oracle Certification</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section scroll">
+  <h2>Contact</h2>
+
+  <div class="about-box">
+    <p>Email: kanishkarajkumar05@gmail.com</p>
+    <p>Phone: 7448443337</p>
+  </div>
+
+  <div class="social-icons">
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-github"></i>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal">
+  <div class="modal-box">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
